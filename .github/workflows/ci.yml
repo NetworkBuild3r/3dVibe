@@ -48,7 +48,7 @@ jobs:
       - run: bin/rails test
 
   curator:
-    runs-on: ubuntu-latest
+    runs-on: k8
     defaults:
       run:
         working-directory: curator
@@ -60,7 +60,7 @@ jobs:
       - run: ruby test/run.rb
 
   web:
-    runs-on: ubuntu-latest
+    runs-on: k8
     defaults:
       run:
         working-directory: web
