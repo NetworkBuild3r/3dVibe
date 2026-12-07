@@ -20,7 +20,7 @@ env:
 
 jobs:
   publish:
-    runs-on: ubuntu-latest
+    runs-on: k8-build
     strategy:
       fail-fast: false
       matrix:
